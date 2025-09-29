@@ -1,0 +1,28 @@
+{
+    "tags": [],
+    "customFields": [],
+    "type": "lead",
+    "locationId": "70gv3VUrzOCIk577VcXP",
+    "firstName": "TestDavid",
+    "lastName": "SDET",
+    "email": "testDavid@sdet.com",
+    "bounceEmail": false,
+    "unsubscribeEmail": false,
+    "timezone": null,
+    "dnd": false,
+    "additionalEmails": [],
+    "additionalPhones": [],
+    "internalSource": {
+        "type": "manual_addition",
+        "id": "tkgswVqIasjwM4Ub5amo",
+        "userName": "Candidate 1"
+    },
+    "attributionSource": {
+        "sessionSource": "CRM UI",
+        "medium": "manual",
+        "mediumId": null
+    },
+    "dirty": true,
+    "skipTrigger": false,
+    "validateEmail": false
+}
